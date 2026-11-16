@@ -28,11 +28,11 @@ Elisabeth </canvas>
 
         <img src="images/profile.jpg" alt="My Profile Picture" width="200" height="200">
 
-        <p>
+        <p class="tagline">
            Software Engineering student and aspiring web developer.
 
         </p>
-        <button onclick="document.getElementById('hire-dialog').showModal()">
+        <button type="button"  class="btn"  onclick="document.getElementById('hire-dialog').showModal()">
     Hire me
 </button>
 
@@ -216,7 +216,7 @@ optimum="1">20%</meter>
 
         <section id="projects">
             <h2>My Projects</h2>
-            <article>
+            <article class="card">
                 <h3>Cafeteria Management System</h3>
 
                 <img src="images/project-cafeteria.png" alt="Cafeteria Management System project" width="300">
@@ -227,7 +227,7 @@ optimum="1">20%</meter>
             </article>
 
 
-            <article>
+            <article class="card">
                 <h3>Searching Algorithm</h3>
 
                 <img src="images/project-algorithm.png" alt="Searching Algorithm project" width="300">
@@ -237,7 +237,7 @@ optimum="1">20%</meter>
                 </p>
             </article>
 
-            <article>
+            <article class="card">
                 <h3>My First C++ Program</h3>
 
                 <pre><code>
@@ -470,8 +470,8 @@ int main() {
                     <label for="copy">Send me a copy of this message</label>
 
                 </fieldset>
-                <button type="submit">Send Message</button>
-                <button type="reset">Clear</button>
+                <button type="submit" class="btn">Send Message</button>
+                <button type="reset" class="btn btn-secondary">Clear</button>
 
 
 

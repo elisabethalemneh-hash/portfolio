@@ -118,7 +118,34 @@ padding: 0.5rem;
 ul ul {
 list-style-type: square; /* like type=&quot;square&quot; */
 }
-Checkpoint:
+
+
+/* ---------- Header ---------- */
+header {
+background-image: url(&quot;../images/pattern.png&quot;),
+linear-gradient(135deg, #1f5fa8, #0b2d55);
+color: white;
+
+}
+
+header h1 {
+color: white; /* beats h1 (1 point) */
+}
+header .tagline {
+color: rgba(255, 255, 255, 0.85); /* 85% white */
+}
+header nav a:link,
+header nav a:visited {
+color: white; /* beats a:link (11 points) */
+border-color: rgba(255, 255, 255, 0.6);
+}
+header nav a:hover {
+background-color: rgba(255, 255, 255, 0.15);
+}
+header .btn {
+background-color: hsl(37, 91%, 55%);
+color: #22313f;
+}
 
 body {
   background-color: #f4f6f9;
@@ -216,8 +243,32 @@ pre {
   background-color: white;
 }
 
+/* ---------- Contact ---------- */
 #contact {
-  background-color: #e8eef6;
+background-image: linear-gradient(rgba(255, 255, 255, 0.88), rgba(255, 255, 255,
+0.88)),
+url(&quot;../images/contact-bg.jpg&quot;);
+background-size: cover;
+background-position: center;
+background-attachment: fixed;
+}
+
+aside {
+ background-image: radial-gradient(circle at top left, #fff3dc, white 70%);
+}
+footer {
+ background-color: #22313f;
+ color: rgba(255, 255, 255, 0.8);
+}
+dialog::backdrop {
+ background-color: rgba(11, 45, 85, 0.6); /* blue-tinted dimming */
+}
+
+.card img {
+opacity: 0.85;
+}
+.card:hover img {
+opacity: 1;
 }
 
 /* descendant: every link inside the menu */

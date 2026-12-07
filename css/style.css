@@ -16,10 +16,7 @@
   /* width includes padding and border */
 }
 
-body {
-  margin: 0;
-  /* remove the browser&#39;s default 8px */
-}
+
 
 /* ---------- Layout ---------- */
 main {
@@ -46,7 +43,7 @@ header img {
 }
 
 header img {
-  border: 4px solid white;
+  border: 4px solid hwb(0 100% 0%);
   border-radius: 50%;
   /* rounds the corners into a circle */
 }
@@ -186,6 +183,8 @@ body {
   font-size: 1rem;
   line-height: 1.6;
   /* 1.6 × the font size: easier to read */
+    margin: 0;
+  /* remove the browser&#39;s default 8px */
 }
 
 
@@ -195,7 +194,7 @@ mark {
 }
 
 html {
-  font-size: 20px;
+  font-size: 16px;
   /* 1rem = 16px everywhere */
 }
 
@@ -418,4 +417,24 @@ ol li:first-child {
 /* striped table rows */
 tbody tr:nth-child(even) {
   background-color: #eef2f7;
+}
+
+.screenshot {
+float: left;
+width: 45%;
+margin: 0  1.5rem 1rem 0; 
+}
+.card h3,
+.card details {
+clear: both; 
+}
+.card {
+overflow: auto; 
+}
+
+pre {
+background-color: #22313f;
+color: #e4e9f0;
+padding: 1rem;
+overflow: auto;
 }

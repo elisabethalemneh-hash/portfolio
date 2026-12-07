@@ -11,54 +11,53 @@
     <meta name="author" content="Elisabeth Alemneh">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Elisabeth Alemneh | Portfolio</title>
-        <link rel="icon" href="images/favicon.png">
-        <link
-href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
-    
-        <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="images/favicon.png">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
 
 </head>
 
 <body>
     <header>
         <canvas id="logo" width="120" height="120">
-Elisabeth </canvas>
+            Elisabeth </canvas>
 
         <h1>Elisabeh Alemneh</h1>
 
         <img src="images/profile.jpg" alt="My Profile Picture" width="200" height="200">
 
         <p class="tagline">
-           Software Engineering student and aspiring web developer.
-
+            Software Engineering student and aspiring web developer.
         </p>
-        <button type="button"  class="btn"  onclick="document.getElementById('hire-dialog').showModal()">
-    Hire me
-</button>
+        
+        <button type="button" class="btn" onclick="document.getElementById('hire-dialog').showModal()">
+            Hire me
+        </button>
 
-<dialog id="hire-dialog">
+        <dialog id="hire-dialog">
 
-    <h2>Available for internships</h2>
+            <h2>Available for internships</h2>
 
-    <p>
-        I am available for internships and freelance web projects from June 2027.
-    </p>
+            <p>
+                I am available for internships and freelance web projects from June 2027.
+            </p>
 
-    <p>
-        Send me a message or download my CV.
-    </p>
+            <p>
+                Send me a message or download my CV.
+            </p>
 
-    <a href="#contact">Send me a message</a>
+            <a href="#contact">Send me a message</a>
 
-    <a href="files/cv.pdf" download>Download my CV</a>
+            <a href="files/cv.pdf" download>Download my CV</a>
 
-    <br><br>
+            <br><br>
 
-    <button onclick="document.getElementById('hire-dialog').close()">
-        Close
-    </button>
+            <button type="button" onclick="document.getElementById('hire-dialog').close()" class="btn">
+                Close
+            </button>
 
-</dialog>
+        </dialog>
 
 
         <nav>
@@ -80,7 +79,7 @@ Elisabeth </canvas>
                 I enjoy learning new programming concepts, solving problems, and
                 exploring how technology can be used to build useful solutions.
             </p>
-             <p>
+            <p>
                 I am curious about technology and excited about building useful applications.
                 My goal is to become a skilled software engineer.
             </p>
@@ -98,21 +97,21 @@ Elisabeth </canvas>
             <p>
                 My first programming language was C++.
                 I am also learning <abbr title="HyperText Markup Language">HTML</abbr>
-, CSS, Python and Java.
+                , CSS, Python and Java.
             </p>
 
             <p>
                 Fun Fact: My name was actually Zion until 3<sup>rd</sup> Grade.
             </p>
 
-            
+
             <p>My favourite tag is &lt;main&gt;, because it tells the browser
- where the important content is &amp; helps screen 
+                where the important content is &amp; helps screen
             <h3>Hear my introduction</h3>
-        <audio controls>
-        <source src="media/intro.mp3" type="audio/mpeg">
-        Your browser does not support the audio element.
-        </audio>
+            <audio controls>
+                <source src="media/intro.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
         </section>
 
 
@@ -130,15 +129,13 @@ Elisabeth </canvas>
             <p>
                 A useful reminder is <q>Practice makes progress.</q>
             </p>
-<p>Book I am reading: <cite>Atomic Habits</cite> by James Clear</p>
+            <p>Book I am reading: <cite>Atomic Habits</cite> by James Clear</p>
 
-           
+
 
             <h3>A talk I recommend</h3>
-            <iframe src="https://www.youtube.com/embed/rOYlOdDgYUU?si=KtXTFaphL41IxzC2"
-            width="560" height="315"
-            title="YouTube video: name of the talk"
-            allowfullscreen>
+            <iframe src="https://www.youtube.com/embed/rOYlOdDgYUU?si=KtXTFaphL41IxzC2" width="560" height="315"
+                title="YouTube video: The diary of CEO" allowfullscreen>
             </iframe>
         </aside>
 
@@ -168,26 +165,25 @@ Elisabeth </canvas>
                     </ul>
                 </li>
             </ul>
-            
-        <h3>Skill Levels</h3>
-<p>
- <label for="lvl-html">HTML</label>
- <meter id="lvl-html" value="0.8" min="0" max="1">80%</meter>
-</p>
-<p>
- <label for="lvl-python">Python</label>
- <meter id="lvl-python" value="0.7" min="0" max="1">70%</meter>
-</p>
-<p>
- <label for="lvl-js">JavaScript</label>
- <meter id="lvl-js" value="0.2" min="0" max="1" low="0.3" high="0.7"
-optimum="1">20%</meter>
+
+            <h3>Skill Levels</h3>
+            <p>
+                <label for="lvl-html">HTML</label>
+                <meter id="lvl-html" value="0.8" min="0" max="1">80%</meter>
+            </p>
+            <p>
+                <label for="lvl-python">Python</label>
+                <meter id="lvl-python" value="0.7" min="0" max="1" optimum="0" >70%</meter>
+            </p>
+            <p>
+                <label for="lvl-js">JavaScript</label>
+                <meter id="lvl-js" value="0.2" min="0" max="1" low="0.3" high="0.7" optimum="1">20%</meter>
 
 
-</p>
- <canvas id="skillsChart" width="300" height="150">
-    Skills bar chart
-</canvas>
+            </p>
+            <canvas id="skillsChart" width="300" height="150">
+                Skills bar chart
+            </canvas>
 
             <h3>My Learning Roadmap</h3>
 
@@ -258,21 +254,23 @@ int main() {
 
         <section id="education">
             <h2>Education</h2>
-          <h3>BSc in Software Engineering</h3>
-           <p>Addis Ababa Science and Technology University <abbr title="Addis Ababa Science and Technology University">(AASTU),</abbr>
+            <h3>BSc in Software Engineering</h3>
+            <p>Addis Ababa Science and Technology University <abbr
+                    title="Addis Ababa Science and Technology University">(AASTU),</abbr>
 
- <time datetime="2023-09">September 2023</time> – present</p>
+                <time datetime="2023-09">September 2023</time> – present
+            </p>
             <p>
- <label for="degree">Degree progress:</label>
- <progress id="degree" value="40" max="100">40%</progress> 40%
-</p>
+                <label for="degree">Degree progress:</label>
+                <progress id="degree" value="40" max="100">40%</progress> 40%
+            </p>
 
 
 
-            
+
             <table border="1" cellpadding="8" cellspacing="0">
 
-                <caption>Academic Record —  BSc in Software Engineering</caption>
+                <caption>Academic Record — BSc in Software Engineering</caption>
 
                 <thead>
                     <tr>
@@ -354,7 +352,7 @@ int main() {
 
             <p>
                 Phone:
-<a href="tel:+251930355993">+251&nbsp;930&nbsp;355&nbsp;993</a>
+                <a href="tel:+251930355993">+251&nbsp;930&nbsp;355&nbsp;993</a>
             </p>
 
             <p>
@@ -373,7 +371,7 @@ int main() {
 
             <p>
                 <a href="files/cv.pdf" download>Download my <abbr title="Curriculum Vitae">CV</abbr>
- (PDF)</a>
+                    (PDF)</a>
             </p>
 
             <h3>Connect With Me</h3>
@@ -391,18 +389,18 @@ int main() {
 
                 <area shape="rect" coords="420,40,580,160" href="mailto:elisabethalemneh@gmail.com" alt="Email">
 
-          <h3>Where I study</h3>
-        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3941.940058128082!2d38.809753399999984!3d8.885165400000002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x164b82a7e392203f%3A0xb05f440eacc98f9f!2sAddis%20Ababa%20Science%20and%20Technology%20University!5e0!3m2!1sen!2set!4v1793813594605!5m2!1sen!2set"
-        width="600" height="300"
-        title="Map of my university campus">
-        </iframe>
+                <h3>Where I study</h3>
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3941.940058128082!2d38.809753399999984!3d8.885165400000002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x164b82a7e392203f%3A0xb05f440eacc98f9f!2sAddis%20Ababa%20Science%20and%20Technology%20University!5e0!3m2!1sen!2set!4v1793813594605!5m2!1sen!2set"
+                    width="600" height="300" title="Map of my university campus">
+                </iframe>
 
 
 
             </map>
 
             <h3>Send me a message</h3>
-            <form action="thank-you.html" method="get" enctype="multipart/form-data">
+            <form action="thank-you.html" method="post" enctype="multipart/form-data">
                 <fieldset>
                     <legend>Your Details</legend>
                     <label for="fullname">Full name:</label>
@@ -487,48 +485,48 @@ int main() {
     </footer>
 
     <script>
- const canvas = document.getElementById('logo');
- const ctx = canvas.getContext('2d');
- // 1. Blue square background: x, y, width, height
- ctx.fillStyle = "#1f5fa8";
- ctx.fillRect(0, 0, 120, 120);
- // 2. White circle: centre x, centre y, radius, start angle, end angle
- ctx.beginPath();
- ctx.arc(60, 60, 45, 0, 2 * Math.PI);
- ctx.fillStyle = "white";
- ctx.fill();
- // 3. Initials in the middle
- ctx.fillStyle = "#1f5fa8";
- ctx.font = "bold 36px Arial";
- ctx.textAlign = "center";
- ctx.textBaseline = "middle";
- ctx.fillText("EA", 60, 62);
+        const canvas = document.getElementById('logo');
+        const ctx = canvas.getContext('2d');
+        // 1. Blue square background: x, y, width, height
+        ctx.fillStyle = "#1f5fa8";
+        ctx.fillRect(0, 0, 120, 120);
+        // 2. White circle: centre x, centre y, radius, start angle, end angle
+        ctx.beginPath();
+        ctx.arc(60, 60, 45, 0, 2 * Math.PI);
+        ctx.fillStyle = "white";
+        ctx.fill();
+        // 3. Initials in the middle
+        ctx.fillStyle = "#1f5fa8";
+        ctx.font = "bold 36px Arial";
+        ctx.textAlign = "center";
+        ctx.textBaseline = "middle";
+        ctx.fillText("EA", 60, 62);
 
- // Skills bar chart
-const chart = document.getElementById("skillsChart");
-const chartCtx = chart.getContext("2d");
+        // Skills bar chart
+        const chart = document.getElementById("skillsChart");
+        const chartCtx = chart.getContext("2d");
 
-// HTML bar
-chartCtx.fillStyle = "#263D69";
-chartCtx.fillRect(30, 34, 40, 96);
+        // HTML bar
+        chartCtx.fillStyle = "#263D69";
+        chartCtx.fillRect(30, 34, 40, 96);
 
-// Python bar
-chartCtx.fillStyle = "#4A90E2";
-chartCtx.fillRect(120, 46, 40, 84);
+        // Python bar
+        chartCtx.fillStyle = "#4A90E2";
+        chartCtx.fillRect(120, 46, 40, 84);
 
-// JavaScript bar
-chartCtx.fillStyle = "#E0A526";
-chartCtx.fillRect(210, 106, 40, 24);
+        // JavaScript bar
+        chartCtx.fillStyle = "#E0A526";
+        chartCtx.fillRect(210, 106, 40, 24);
 
-// Skill names
-chartCtx.fillStyle = "black";
-chartCtx.font = "12px Arial";
-chartCtx.textAlign = "center";
+        // Skill names
+        chartCtx.fillStyle = "black";
+        chartCtx.font = "12px Arial";
+        chartCtx.textAlign = "center";
 
-chartCtx.fillText("HTML", 50, 145);
-chartCtx.fillText("Python", 140, 145);
-chartCtx.fillText("JavaScript", 230, 145);
-</script>
+        chartCtx.fillText("HTML", 50, 145);
+        chartCtx.fillText("Python", 140, 145);
+        chartCtx.fillText("JavaScript", 230, 145);
+    </script>
 
 
 </body>

@@ -19,14 +19,14 @@
 </head>
 
 <body>
-    <header>
+    <header id="top">
         <canvas id="logo" width="120" height="120">
             Elisabeth </canvas>
 
-        <h1>Elisabeh Alemneh</h1>
 
         <img src="images/profile.jpg" alt="My Profile Picture" width="200" height="200">
-
+        <h1>Elisabeh Alemneh</h1>
+     <div class="hero-txt">
         <p class="tagline">
             Software Engineering student and aspiring web developer.
         </p>
@@ -58,9 +58,9 @@
             </button>
 
         </dialog>
-
-
-        <nav>
+      </div>
+    </header>
+     <nav>
             <a href="#about">About</a> |
             <a href="#skills">Skills</a> |
             <a href="#projects">Projects</a> |
@@ -68,7 +68,6 @@
             <a href="#contact">Contact</a> |
             <a href="projects.html">All Projects</a>
         </nav>
-    </header>
     <main>
         <section id="about">
             <h2>About Me</h2>
@@ -213,7 +212,7 @@
         <section id="projects">
             <h2>My Projects</h2>
             <article class="card">
-                <h3>Cafeteria Management System</h3>
+                <h3>Cafeteria Management System <span class="badge">New</span></h3>
 
                 <img src="images/project-cafeteria.png" alt="Cafeteria Management System project" width="300">
 
@@ -342,7 +341,7 @@ int main() {
             <h2>Contact Me</h2>
             <p>Address:<br>Addis Ababa,<br>Ethiopia</p>
 
-
+      <div class="contact-links">
             <p>
                 Email:
                 <a href="mailto:elisabethalemneh@gmail.com">
@@ -373,6 +372,7 @@ int main() {
                 <a href="files/cv.pdf" download>Download my <abbr title="Curriculum Vitae">CV</abbr>
                     (PDF)</a>
             </p>
+            </div>
 
             <h3>Connect With Me</h3>
 
@@ -528,7 +528,7 @@ int main() {
         chartCtx.fillText("JavaScript", 230, 145);
     </script>
 
-
+<a href="#top" class="back-to-top">↑ Top</a>
 </body>
 
 </html>

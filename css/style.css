@@ -4,10 +4,10 @@
 /* ---------- Base ---------- */
 
 /* Palette
- Primary #1f5fa8 (blue, same as the logo)
+ Primary var(--primary) (blue, same as the logo)
  Dark #22313f (text)
- Accent hsl(37, 91%, 55%) (orange)
- Light #f4f6f9 (page background)
+ Accent var(--accent) (orange)
+ Light var (--big )(page background)
 */
 
 /* ---------- Reset ---------- */
@@ -22,7 +22,7 @@
 main {
   max-width: 900px;
   margin: 0 auto;
-  padding: 0 1rem;
+  padding: 0 var(--space);
 }
 
 header {
@@ -67,29 +67,26 @@ aside {
 }
 
 aside {
-  border-left: 6px solid hsl(37, 91%, 55%);
+  border-left: 6px solid var(--accent);
 }
 
 .card {
   padding: 1rem 1.5rem;
   margin: 1rem 0;
 
-  border: 1px solid #d5dde8;
+  border: 1px solid var(--border);
 }
 
 .card img,
 video {
   display: block;
   max-width: 100%;
-  /* never wider than the card */
   height: auto;
-  /* keep the proportions */
 }
 
 iframe {
   display: block;
   max-width: 100%;
-  /* no height: auto here, iframes have no natural height */
 }
 
 .btn {
@@ -100,7 +97,7 @@ iframe {
 fieldset {
   margin: 0 0 1rem;
   padding: 1rem;
-  border: 2px solid #d5dde8;
+  border: 2px solid var(--border);
 }
 
 input[type="text"],
@@ -117,12 +114,12 @@ table {
   border-collapse: collapse;
   /* one line between cells, like cellspacing=&quot;0&quot; */
   margin: 1rem 0;
-  background-color: white;
+  background-color: var(--surface);
 }
 
 th,
 td {
-  border: 1px solid #c5d0de;
+  border: 1px solid var(--border);
   /* like border=&quot;1&quot; */
   padding: 0.5rem 0.75rem;
   /* like cellpadding */
@@ -144,7 +141,7 @@ ul ul {
 /* ---------- Header ---------- */
 header {
   background-image: url("../images/pattern.png"),
-    linear-gradient(135deg, #1f5fa8, #0b2d55);
+    linear-gradient(135deg, var(--primary), #0b2d55);
   color: white;
 
 }
@@ -171,13 +168,13 @@ header nav a:hover {
 }
 
 header .btn {
-  background-color: hsl(37, 91%, 55%);
+  background-color: var(--accent);
   color: #22313f;
 }
 
 body {
-  background-color: #f4f6f9;
-  color: #22313f;
+  background-color:var(--bg);
+  color: var(--text);
   /* hex */
   font-family: 'Poppins', Arial, sans-serif;
   font-size: 1rem;
@@ -207,7 +204,7 @@ h3 {
 }
 
 h1 {
-  color: #1f5fa8;
+  color: var(--primary);
   /* hex */
   font-size: 2.5rem;
   text-align: center;
@@ -219,19 +216,19 @@ h2 {
   letter-spacing: 2px;
   /*font-size: 1.8rem; */
   font-size: 6vw;
-  color: rgb(31, 95, 168);
+  color:var(--primary);
   /* the same blue in RGB */
 
 }
 
 h3 {
-  color: hsl(212, 69%, 39%);
+  color: var(--primary-dark));
   /* the same blue in HSL */
   font-size: 1.2rem;
 }
 
 a {
-  color: #1f5fa8;
+  color: var(--primary);
   text-decoration: none;
   /* removes the underline */
 }
@@ -251,12 +248,12 @@ pre {
 .tagline {
   text-align: center;
   font-size: 1.2rem;
-  color: #5a6b7d;
+  color: var(--muted);
   letter-spacing: 1px;
 }
 
 .btn {
-  background-color: #1f5fa8;
+  background-color: var(--primary);
   color: white;
   font-family: inherit;
   /* buttons do not inherit fonts by default */
@@ -270,13 +267,12 @@ pre {
 }
 
 .card {
-  background-color: white;
+  background-color: var(--surface);
 }
 
 /* ---------- Contact ---------- */
 #contact {
-  background-image: linear-gradient(rgba(255, 255, 255, 0.88), rgba(255, 255, 255,
-        0.88)),
+  background-image: linear-gradient(var(--overlay), var(--overlay)),
     url("../images/contact-bg.jpg");
   background-size: cover;
   background-position: center;
@@ -284,7 +280,7 @@ pre {
 }
 
 aside {
-  background-image: radial-gradient(circle at top left, #fff3dc, white 70%);
+  background-image: radial-gradient(circle at top left, var(--glow), var(--surface) 70%);
 }
 
 footer {
@@ -314,7 +310,7 @@ nav a {
 
 /* child: only paragraphs directly inside a card */
 .card>p {
-  color: #5a6b7d;
+  color: var(--muted);
 }
 
 /* adjacent sibling: the first paragraph after each section heading */
@@ -335,7 +331,7 @@ input[type="number"],
 input[type="date"],
 select,
 textarea {
-  border: 2px solid #1f5fa8;
+  border: 2px solid var(--primary);
   font-family: inherit;
   font-size: 1rem;
 }
@@ -370,7 +366,7 @@ a[download]::before {
 
 h2::before {
   content: "// ";
-  color: hsl(37, 91%, 55%);
+  color: var(--accent);
   /* accent orange */
 }
 
@@ -380,7 +376,7 @@ h2+p::first-line {
 
 /* ---------- Link states ---------- */
 a:link {
-  color: #1f5fa8;
+  color: var(--primary);
 }
 
 /* not visited yet */
@@ -412,6 +408,7 @@ a:active {
 /* first step of every ordered list */
 ol li:first-child {
   font-weight: 600;
+
 }
 
 /* striped table rows */
@@ -451,7 +448,7 @@ a.back-to-top {
 position: fixed;
 bottom: 1.5rem;
 right: 1.5rem;
-background-color: hsl(37, 91%, 55%);
+background-color: var(--accent);
 color: #22313f;
 padding: 0.5rem 1rem;
 font-weight: 600;
@@ -464,7 +461,7 @@ position: relative;
 position: absolute;
 top: 0.75rem;
 right: 0.75rem;
-background-color: hsl(37, 91%, 55%);
+background-color: var(--accent);
 color: #22313f;
 font-size: 0.75rem;
 padding: 0.2rem 0.6rem;
@@ -490,8 +487,8 @@ z-index: 100;
  width: 90%; 
  max-width: 420px; 
  padding: 2rem; 
- background-color: white; 
- border: 1px solid #d5dde8; 
+ background-color: var(--surface); 
+ border: 1px solid var(--border); 
  text-align: center; 
 } 
 
@@ -540,8 +537,8 @@ footer p {
 .contact-links p { 
  margin: 0; 
  padding: 0.4rem 0.8rem; 
- background-color: white; 
- border: 1px solid #d5dde8; 
+ background-color: var(--surface); 
+ border: 1px solid var(--border); 
 } 
 
 .project-grid {
@@ -558,4 +555,35 @@ display: grid;
 grid-template-columns: 1fr 1fr;
 column-gap: 2rem;
 row-gap: 1rem;
+}
+
+:root { 
+--primary: #1f5fa8;
+}
+
+h2 {
+color: var(--primary);
+}
+.badge {
+color: var(--badge-text, white); 
+}
+
+
+:root {
+--primary: #1f5fa8;
+--primary-dark: #0b2d55;
+--accent: hsl(37, 91%, 55%);
+--text: #22313f;
+--muted: #5a6b7d;
+--bg: #f4f6f9;
+--surface: white;
+--border: #d5dde8;
+--overlay: rgba(255, 255, 255, 0.88);
+--glow: #fff3dc;
+--space: 1rem;
+}
+input, select, textarea {
+  /* ...keep your existing properties... */
+  background-color: var(--surface);
+  color: var(--text);
 }
